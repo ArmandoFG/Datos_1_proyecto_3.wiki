@@ -16,7 +16,7 @@
 14. Yo como usuario quiero crear una nueva arista
 15. Yo como usuario quiero actualizar una arista 
 16. Yo como usuario quiero eliminar una arista
-18. Yo como usuario quiero ...................
+18. Yo como usuario quiero quiero una lista de los nodos, ordenados por su grado promedio
 19. Yo como usuario quiero obtener la ruta mas corta entre 2 nodos 
 
 
